@@ -1,4 +1,4 @@
-### CLI args/ config key names
+### CLI [args](https://github.com/DreamingRaven/RavenRecSyst/blob/master/src/arg.py)/ [config](https://github.com/DreamingRaven/RavenRecSyst/blob/master/config/config.ini) key names
 
 | option       | alternate | default                  | isFlag | class  | description   |
 |:------------:|:---------:|:------------------------:|:------:|:------:|:-------------:|
