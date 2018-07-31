@@ -36,3 +36,4 @@
 | \-\-toJustImport|        | False                    | 1      | rrs    | flags using residual temporary files without cleaning to import to db |
 | \-\-pipeline |           | **/config/pipeline.json  | 0      | config | specifies file path to pipeline.json file |
 | \-\-config   |           | **/config/config.ini     | 0      | config | specifies file path to config.ini file |
+| \-\-mongoCursorTimeout   |           | 600     | 0      | mongo | specifies the time in milliseconds to allow a cursor to remain inacive before it is deleted |
