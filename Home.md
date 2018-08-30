@@ -24,4 +24,4 @@ The deep learning building blocks availiable at this time are:
 * [Keras](https://keras.io/)
 * [Tensorflow](https://www.tensorflow.org/) ( Needs [NVIDIA](https://www.nvidia.com/en-gb/) [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit) )
 
-# [Getting Started](https://github.com/DreamingRaven/Nemesyst/wiki/Getting-Started)
+# [Getting Started](https://github.com/DreamingRaven/Nemesyst/wiki/Installation)
