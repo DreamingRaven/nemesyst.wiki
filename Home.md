@@ -1,6 +1,6 @@
-#Nemesyst
+# Nemesyst
 
-##A Short Introduction
+## A Short Introduction
 
 [Nemesyst](https://github.com/DreamingRaven/Nemesyst) is a highly [config](https://github.com/DreamingRaven/Nemesyst/tree/master/config)urable, generalised, [deep learning](https://en.wikipedia.org/wiki/Deep_learning) framework for [sequence based models](https://www.coursera.org/learn/nlp-sequence-models).
 The deep learning building blocks availiable at this time are:
